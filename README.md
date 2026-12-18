@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm PaprikaMason 🎨
 
-<!--
-**PaprikaMason/PaprikaMason** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · R
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Exploring APIs; Around Florence; Learning C and C#.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a frontend engineer. Making bits behave. Based in Florence.
+
+**What do you work with?**
+C & Linux, C++ & Python, Julia, Scala, TypeScript & Node.js, Bash.
+
+**Any fun fact?**
+I enjoy reading other people's dotfiles.
